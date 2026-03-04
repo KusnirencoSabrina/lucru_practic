@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supraviețuire în Arena Cyber – Luptător Ceresc</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Supraviețuire în Arena Cyber – Luptător Ceresc</h1>
+    </header>
+    <main>
+        <section id="menu">
+            <button id="startBtn">Începe Jocul</button>
+            <button id="restartBtn" style="display: none;">Joacă din nou</button>
+            <button id="instructionsBtn">Instrucțiuni</button>
+        </section>
+
+        <section id="gameSection" style="display: none;">
+            <canvas id="gameCanvas"></canvas>
+            <div id="hud">
+                <div id="score">Scor: 0</div>
+                <div id="timer">Timp: 0s</div>
+                <div id="fps">FPS: 0</div>
+                <div id="hpBarContainer">
+                    <div id="hpBar"></div>
+                </div>
+            </div>
+            <div id="message" style="display: none;"></div>
+        </section>
+
+        <section id="instructions" style="display: none;">
+            <h2>Instrucțiuni</h2>
+            <p>Bine ai venit în Supraviețuire în Arena Cyber – Luptător Ceresc!</p>
+            <p>Controlezi un avion de luptă futuristic și trebuie să supraviețuiești cât mai mult timp posibil distrugând drone inamice.</p>
+            <ul>
+                <li><strong>Controale:</strong></li>
+                <li>WASD sau săgeți – mișcare avion</li>
+                <li>Space – trage</li>
+                <li>P – pauză / reia jocul</li>
+                <li><strong>Obiectiv:</strong> Distruge inamici pentru puncte. Evită coliziunile!</li>
+                <li><strong>Power-up-uri:</strong> Apar periodic – dau viață extra sau puncte bonus.</li>
+                <li><strong>Niveluri:</strong> Dificultatea crește treptat.</li>
+                <li><strong>Game Over:</strong> Când viața ajunge la zero. Cel mai bun scor se salvează.</li>
+            </ul>
+            <button id="backBtn">Înapoi la meniu</button>
+        </section>
+    </main>
+    <footer>
+        <p>Creat cu HTML5 Canvas – fără framework-uri</p>
+    </footer>
+
+    <!-- Sunete (adaugă fișierele tale) -->
+    <audio id="bgMusic" loop><source src="background-music.mp3" type="audio/mpeg"></audio>
+    <audio id="shootSound"><source src="shoot.mp3" type="audio/mpeg"></audio>
+    <audio id="explosionSound"><source src="explosion.mp3" type="audio/mpeg"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
